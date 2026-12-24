@@ -1,0 +1,1895 @@
+{
+ "version": 1,
+ "cities": [
+  {
+   "id": "amsterdam",
+   "name": "Amsterdam",
+   "names": {
+    "es": "Ámsterdam"
+   },
+   "country": "NL",
+   "continent": "EU",
+   "bbox": [
+    52.241,
+    4.6678,
+    52.4648,
+    5.0671
+   ],
+   "timeZone": "Europe/Amsterdam",
+   "updated": "2026-12",
+   "source": "OVapi / NDOV Loket (CC0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/amsterdam/walk.bin",
+     "bytes": 8809512,
+     "sha256": "8a21326c9a5fc897d078d66c6b9a0d03b706f0de56a37291ccf9e36fba98fe3b"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/amsterdam/drive.bin",
+     "bytes": 2499008,
+     "sha256": "c6f3e925b7fe096ccf6952ebeda2496453cec8a36adc48de4ec92d7c12d170b0"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/amsterdam/places.bin",
+     "bytes": 1257384,
+     "sha256": "841049659d613c6b03f99c12a071eb129f3f79d7a8b212003146a6be757abf57"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/amsterdam/transit.json",
+     "bytes": 905743,
+     "sha256": "7d1def59a2d0739c59a884ef0ef537bdb1ba359a70104a67a0be2e53cc2923f7"
+    }
+   }
+  },
+  {
+   "id": "antalya",
+   "name": "Antalya",
+   "country": "TR",
+   "continent": "AS",
+   "bbox": [
+    36.7748,
+    30.4676,
+    37.1598,
+    31.1181
+   ],
+   "timeZone": "Europe/Istanbul",
+   "updated": "2026-12",
+   "source": "KentKart Antalya, community GTFS by Egezenn (CC0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/antalya/walk.bin",
+     "bytes": 3931668,
+     "sha256": "d0b7b64f154dda8c6124993fa0257371675ea7bfa6f8799e71657fcb30fe1183"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/antalya/drive.bin",
+     "bytes": 2710800,
+     "sha256": "4f0e31f94454ff9ce09c06d53079edb90f97de917a44dc02ea787584f5b0eb1c"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/antalya/places.bin",
+     "bytes": 329720,
+     "sha256": "ffeeeb32880c56774ad6960eb9ab1047953533ef9e62545197552b4c304dae9a"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/antalya/transit.json",
+     "bytes": 612154,
+     "sha256": "97a02efedbd5254879cd15a121e4dfa6b9cfc9b9be6ce7b5a738a3a40358e6f3"
+    }
+   }
+  },
+  {
+   "id": "athens",
+   "name": "Athens",
+   "names": {
+    "es": "Atenas"
+   },
+   "country": "GR",
+   "continent": "EU",
+   "bbox": [
+    37.8405,
+    23.5817,
+    38.1149,
+    23.9714
+   ],
+   "timeZone": "Europe/Athens",
+   "updated": "2026-12",
+   "source": "OASA, Athens Urban Transport Organization (data.gov.gr)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/athens/walk.bin",
+     "bytes": 8929288,
+     "sha256": "4ae159df14ee460455e927e56199e89ff930fc4e171e2fa6f7d8d3e9c99cd403"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/athens/drive.bin",
+     "bytes": 5202656,
+     "sha256": "edede9bca3fbe71245b2ad61bb21acae67cda119a3a6803b2daa2b464eafe786"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/athens/places.bin",
+     "bytes": 2798836,
+     "sha256": "e488290b3b455752e43a594fe9481b77f99edda761cc8fcce75c491b1f78889e"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/athens/transit.json",
+     "bytes": 900776,
+     "sha256": "2ceff4de73110254f0028389455150deb173501f994b42c835bd30830c334c8a"
+    }
+   }
+  },
+  {
+   "id": "bali",
+   "name": "Bali",
+   "country": "ID",
+   "continent": "AS",
+   "bbox": [
+    -8.7452,
+    115.0654,
+    -8.3624,
+    115.3571
+   ],
+   "timeZone": "Asia/Makassar",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/bali/walk.bin",
+     "bytes": 5270236,
+     "sha256": "c32bfbce4e320b11e41a9b7d4bb65d8870e10e33b2c5c9efc8f2955512875ebd"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/bali/drive.bin",
+     "bytes": 5398284,
+     "sha256": "3c6864d3ee8f6645f2fea2da5b945f997f1ab8fed7d9ade2c71f3ef180068ece"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/bali/places.bin",
+     "bytes": 1148828,
+     "sha256": "0a60e9c3b158636795f3088e03cf401070efc0d3edc72160c8e50e3619783a35"
+    }
+   }
+  },
+  {
+   "id": "bangkok",
+   "name": "Bangkok",
+   "country": "TH",
+   "continent": "AS",
+   "bbox": [
+    13.5682,
+    100.3293,
+    14.0298,
+    100.8218
+   ],
+   "timeZone": "Asia/Bangkok",
+   "updated": "2026-12",
+   "source": "OTP Thailand, Namtang (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/bangkok/walk.bin",
+     "bytes": 23726880,
+     "sha256": "6d78aff15aa8e1680277c331ee9713e823ee75c2535202b5349b4dd8be59ebbd"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/bangkok/drive.bin",
+     "bytes": 20243176,
+     "sha256": "f5f99b33a38ccdd266726a61d3967e8b82d7deff0eab4069747f112f59471e05"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/bangkok/places.bin",
+     "bytes": 3460172,
+     "sha256": "c90f5280aa9b88317e94223f37dcb3c709902a90be48ea75cdaeec73f6a780d0"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/bangkok/transit.json",
+     "bytes": 2833704,
+     "sha256": "f2357c9f22c14e3c89b28f81cdd2e1261e5f732864c840efa3350b22b60450bb"
+    }
+   }
+  },
+  {
+   "id": "barcelona",
+   "name": "Barcelona",
+   "country": "ES",
+   "continent": "EU",
+   "bbox": [
+    41.2734,
+    2.0168,
+    41.4893,
+    2.2826
+   ],
+   "timeZone": "Europe/Madrid",
+   "updated": "2026-12",
+   "source": "TMB, AMB, FGC, TRAM, Renfe Rodalies",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/barcelona/walk.bin",
+     "bytes": 10486768,
+     "sha256": "f274407885a918ce24d9721869f1ec26635c9fe4286f93b21765652028853021"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/barcelona/drive.bin",
+     "bytes": 1671140,
+     "sha256": "aa87fe77af6b9c71c1ec9ac8e898959b71a9c647dc3ff19c18ed0f9ede95a93b"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/barcelona/places.bin",
+     "bytes": 2061576,
+     "sha256": "d8958a444f9bc6926521979d1fdb6ba00880f197201dc5e1d6bd26ee5284513c"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/barcelona/transit.json",
+     "bytes": 942841,
+     "sha256": "8af427c38376c3f28cc64a89be72b25abc60106126c7640daa7971bf3c328f4e"
+    }
+   }
+  },
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "names": {
+    "es": "Berlín"
+   },
+   "country": "DE",
+   "continent": "EU",
+   "bbox": [
+    52.323,
+    13.0602,
+    52.6941,
+    13.7799
+   ],
+   "timeZone": "Europe/Berlin",
+   "updated": "2026-12",
+   "source": "VBB Verkehrsverbund Berlin-Brandenburg (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/berlin/walk.bin",
+     "bytes": 40305612,
+     "sha256": "0739b54d89ae36cacd038f76533eb2bc596c3881507c8f925845437323e3792c"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/berlin/drive.bin",
+     "bytes": 6611772,
+     "sha256": "04988b01bc19d0f2624ee6fb51950658facf6c199aed3b75e18a5bfefbfde438"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/berlin/places.bin",
+     "bytes": 3796488,
+     "sha256": "b1fe9a626ef6a3d8dbc33ce53d83dcfab2843b622c1d31cb6f368b640bef1dff"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/berlin/transit.json",
+     "bytes": 2725629,
+     "sha256": "2cd4561bb1de600ed71f418a558b42246cf00f82c9ceb85a75778d8e9167c822"
+    }
+   }
+  },
+  {
+   "id": "budapest",
+   "name": "Budapest",
+   "country": "HU",
+   "continent": "EU",
+   "bbox": [
+    47.3298,
+    18.9092,
+    47.64,
+    19.3179
+   ],
+   "timeZone": "Europe/Budapest",
+   "updated": "2026-12",
+   "source": "BKK Budapesti Közlekedési Központ",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/budapest/walk.bin",
+     "bytes": 9174648,
+     "sha256": "a6ffbdc9615c3967657dd8d6d2b79c1f0723e6ece3294e11405dfba25b327809"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/budapest/drive.bin",
+     "bytes": 3263000,
+     "sha256": "3dba1e511bfcfed350a020a5165215705f58116fecfedbde2eb60a8065f039e2"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/budapest/places.bin",
+     "bytes": 1861748,
+     "sha256": "2acad0ce532347e4009560dcfdbcbc457e88cf68e93eace75507000914e71435"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/budapest/transit.json",
+     "bytes": 972045,
+     "sha256": "71876f3cbf996e85979dec67b2aa225669c3cf230b61f381eb11129db85e1fec"
+    }
+   }
+  },
+  {
+   "id": "buenos-aires",
+   "name": "Buenos Aires",
+   "country": "AR",
+   "continent": "SA",
+   "bbox": [
+    -34.731,
+    -58.5396,
+    -34.523,
+    -58.3208
+   ],
+   "timeZone": "America/Argentina/Buenos_Aires",
+   "updated": "2026-12",
+   "source": "Buenos Aires Data: Subte, Colectivos, Trenes Argentinos",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/buenos-aires/walk.bin",
+     "bytes": 4191404,
+     "sha256": "1cb7e1baf31a906f0d213b591ebd96661214329442c907f3a658471bf5d695dd"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/buenos-aires/drive.bin",
+     "bytes": 1918280,
+     "sha256": "da8cc1a831b48e8d2f5c72e477c0eeb8efb1c8685c6e1378c92a674c9564f5eb"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/buenos-aires/places.bin",
+     "bytes": 1776132,
+     "sha256": "437d9cbfc069537a0a7543ee9de19661e0105620013a0607e19a5b3324ddc919"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/buenos-aires/transit.json",
+     "bytes": 3360676,
+     "sha256": "924198333e9244542440761058cf8727930f66357a393965ebb7201cbdf4995b"
+    }
+   }
+  },
+  {
+   "id": "cairo",
+   "name": "Cairo",
+   "names": {
+    "es": "El Cairo"
+   },
+   "country": "EG",
+   "continent": "AF",
+   "bbox": [
+    29.8469,
+    31.0804,
+    30.4196,
+    31.5772
+   ],
+   "timeZone": "Africa/Cairo",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/cairo/walk.bin",
+     "bytes": 12424288,
+     "sha256": "4dff47a3917074972fa6e2a6252c546d496f406e45001c3b4c202a46144fb7a0"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/cairo/drive.bin",
+     "bytes": 11347544,
+     "sha256": "cf2e5e0c7a34879938b105586a09523e777d9253c24295e5444d84090dc94dcd"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/cairo/places.bin",
+     "bytes": 3345836,
+     "sha256": "3dc75feb217b21806b85301a17ebe4396b41dec0abe48c7f2e952a83bdd2c96e"
+    }
+   }
+  },
+  {
+   "id": "cancun",
+   "name": "Cancún",
+   "country": "MX",
+   "continent": "NA",
+   "bbox": [
+    20.9769,
+    -87.1959,
+    21.309,
+    -86.7424
+   ],
+   "timeZone": "America/Cancun",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/cancun/walk.bin",
+     "bytes": 1989224,
+     "sha256": "5ac82976059879df2ce0e73d077ac12142752fbb4b5731b2315b06c8971774d6"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/cancun/drive.bin",
+     "bytes": 2118760,
+     "sha256": "a6abe759fad32fbf67b5e454aa3f477de565a5d2f1b49a8ad3ea99951955caaf"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/cancun/places.bin",
+     "bytes": 512800,
+     "sha256": "70cbaf77f8416304b3d6b840cb86367da6dfb0470bbfe0a84e5f528bc9b609ba"
+    }
+   }
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "country": "IN",
+   "continent": "AS",
+   "bbox": [
+    28.4115,
+    76.9479,
+    28.7687,
+    77.4981
+   ],
+   "timeZone": "Asia/Kolkata",
+   "updated": "2026-12",
+   "source": "Delhi Metro, Delhi buses and NCRTC via Open Transit Data Delhi",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/delhi/walk.bin",
+     "bytes": 15128316,
+     "sha256": "f8b96e5b07d1b6f05b07c7d6dc37cb964620635bc1f61c53cf24c5bc0a30b492"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/delhi/drive.bin",
+     "bytes": 14153740,
+     "sha256": "f362fee22209db3e361c050e01f02acea50ec4a3f9f5ad03b8e2df0c23b5660d"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/delhi/places.bin",
+     "bytes": 1102752,
+     "sha256": "60ddb2470a3fcb11baae2dadfd2cdf1cd340423c1cb8c9cbdc8b9a6257dab55e"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/delhi/transit.json",
+     "bytes": 3758738,
+     "sha256": "025bc137b86a7a3f01e5393ca6e59a25f3bbe294b2365bfd9f9e85624c739368"
+    }
+   }
+  },
+  {
+   "id": "dubai",
+   "name": "Dubai",
+   "names": {
+    "es": "Dubái"
+   },
+   "country": "AE",
+   "continent": "AS",
+   "bbox": [
+    24.9767,
+    55.0894,
+    25.3812,
+    55.6166
+   ],
+   "timeZone": "Asia/Dubai",
+   "updated": "2026-12",
+   "source": "RTA Dubai (Dubai Pulse open data)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/dubai/walk.bin",
+     "bytes": 11735356,
+     "sha256": "4a88a609b41e1ed8f7002b0ea61a69cd153a2f9ebc5376164107dced90d34b8f"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/dubai/drive.bin",
+     "bytes": 8966040,
+     "sha256": "84762a891d4ca2da000dad079bd9bd6c1781d1ba55e2ba56ed45b06579d20d8c"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/dubai/places.bin",
+     "bytes": 1380852,
+     "sha256": "f81cb09e82264eaa171ae01b547aa21d977d5355f36270994e0b53b7cb5651e7"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/dubai/transit.json",
+     "bytes": 519285,
+     "sha256": "358ed190ef3dd5959bb44839fb4e2d8f42359bdeb4643ea28d0e9b11086cfc5d"
+    }
+   }
+  },
+  {
+   "id": "dublin",
+   "name": "Dublin",
+   "names": {
+    "es": "Dublín"
+   },
+   "country": "IE",
+   "continent": "EU",
+   "bbox": [
+    53.2432,
+    -6.4586,
+    53.4609,
+    -6.0478
+   ],
+   "timeZone": "Europe/Dublin",
+   "updated": "2026-12",
+   "source": "Transport for Ireland / NTA (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/dublin/walk.bin",
+     "bytes": 12589592,
+     "sha256": "0c7a952597fd51381ba9096c3fd9393049318b5e58a96236f2cf47df6bbf9f25"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/dublin/drive.bin",
+     "bytes": 3566440,
+     "sha256": "e0f063a8243e49e96934625c7bdd958e492b62c2aedce0ec3fd1e2c55afc8e60"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/dublin/places.bin",
+     "bytes": 1165108,
+     "sha256": "8680ea722e7ee6584787dc89cfa802449c59044839d69f98611786a04efc9ecf"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/dublin/transit.json",
+     "bytes": 214815,
+     "sha256": "95460b21de42cf55e6280bb92296d28e305477adc0bbd60a4741e349c43929fb"
+    }
+   }
+  },
+  {
+   "id": "florence",
+   "name": "Florence",
+   "names": {
+    "es": "Florencia"
+   },
+   "country": "IT",
+   "continent": "EU",
+   "bbox": [
+    43.7111,
+    11.1424,
+    43.8396,
+    11.3784
+   ],
+   "timeZone": "Europe/Rome",
+   "updated": "2026-12",
+   "source": "Autolinee Toscane (via BusOne)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/florence/walk.bin",
+     "bytes": 3166284,
+     "sha256": "22c3e5fedee031810906350b56a8724a91030c00e806c5ca10156a9d4de4ce2e"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/florence/drive.bin",
+     "bytes": 829180,
+     "sha256": "27d9ed3a79af7158b9c6fb0cd404c5e08464b4231712e529ae264eb8c06bfde6"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/florence/places.bin",
+     "bytes": 500628,
+     "sha256": "caeb729168fe24f51dd52cf908e2595988323b46de5175bba154e7f7c6fdcafc"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/florence/transit.json",
+     "bytes": 1101012,
+     "sha256": "4d1de3098ab549c1d7ae61cc465812aadea8f1eb3e68167cfefa8528229e8d1f"
+    }
+   }
+  },
+  {
+   "id": "ho-chi-minh-city",
+   "name": "Ho Chi Minh City",
+   "names": {
+    "es": "Ciudad Ho Chi Minh"
+   },
+   "country": "VN",
+   "continent": "AS",
+   "bbox": [
+    10.6704,
+    106.5165,
+    10.9099,
+    106.8598
+   ],
+   "timeZone": "Asia/Ho_Chi_Minh",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/ho-chi-minh-city/walk.bin",
+     "bytes": 10184940,
+     "sha256": "e3628f0d4421eba8cab0597e4a8f88803d46e08e76368dae62d18465cb17d9fb"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/ho-chi-minh-city/drive.bin",
+     "bytes": 8963252,
+     "sha256": "eb011124048f3958b7e1492061496705846b3fcb6dd6fc4b65253ba99283c443"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/ho-chi-minh-city/places.bin",
+     "bytes": 1595064,
+     "sha256": "13eff69f9735de227f1799fdabb18a896d553a1e51756c54e63f47ab13fd8b22"
+    }
+   }
+  },
+  {
+   "id": "hong-kong",
+   "name": "Hong Kong",
+   "country": "HK",
+   "continent": "AS",
+   "bbox": [
+    22.2662,
+    113.9025,
+    22.5594,
+    114.4052
+   ],
+   "timeZone": "Asia/Hong_Kong",
+   "updated": "2026-12",
+   "source": "Transport Department, Hong Kong SAR (DATA.GOV.HK)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/hong-kong/walk.bin",
+     "bytes": 9815652,
+     "sha256": "92341513727c3e63d24773f4f2f50b3bed455dc378b208c0990cd2d333c8246b"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/hong-kong/drive.bin",
+     "bytes": 3199856,
+     "sha256": "1a08093fd7f7ba77c534c0cd824c10603075f8109d8b0b6ff65b49031f150bee"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/hong-kong/places.bin",
+     "bytes": 1648952,
+     "sha256": "d660cb625dd3f8409736c0c779f7a11c6115ef68a01bc0d3245a5f70519d8fb5"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/hong-kong/transit.json",
+     "bytes": 4436526,
+     "sha256": "4990d2204460aa6c7f64079cb5704501d0c344ee10bbe604b2070eda10041c5e"
+    }
+   }
+  },
+  {
+   "id": "istanbul",
+   "name": "Istanbul",
+   "names": {
+    "es": "Estambul"
+   },
+   "country": "TR",
+   "continent": "EU",
+   "bbox": [
+    40.9549,
+    28.6436,
+    41.2795,
+    29.1145
+   ],
+   "timeZone": "Europe/Istanbul",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/istanbul/walk.bin",
+     "bytes": 9988156,
+     "sha256": "7bc04fc1a3feadb4b5f033d13c03020e488964ff20921c9012d71734978ec02c"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/istanbul/drive.bin",
+     "bytes": 10333952,
+     "sha256": "d23ad8b55bfe58a5400341a507fe1e02e977342f0926404d56a1421d6a2989a4"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/istanbul/places.bin",
+     "bytes": 3681664,
+     "sha256": "4e3c37ccf1d24e46757a9e31c77b5f78cdb0f8383947a74eba9a1030c91cdaf0"
+    }
+   }
+  },
+  {
+   "id": "kuala-lumpur",
+   "name": "Kuala Lumpur",
+   "country": "MY",
+   "continent": "AS",
+   "bbox": [
+    2.669,
+    101.361,
+    3.4095,
+    101.8942
+   ],
+   "timeZone": "Asia/Kuala_Lumpur",
+   "updated": "2026-12",
+   "source": "Prasarana and KTMB via data.gov.my (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/kuala-lumpur/walk.bin",
+     "bytes": 23884900,
+     "sha256": "a77bbc74e3173ff8943f4441f9b920327be948c3bdbd63ea70efe7df1b166d76"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/kuala-lumpur/drive.bin",
+     "bytes": 18331980,
+     "sha256": "b61870a27d39fc9bcce65aa866ed7342b493566ceb8a702d1c3d86f4fa9438b6"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/kuala-lumpur/places.bin",
+     "bytes": 3171048,
+     "sha256": "013205ee2bd3fcb05c1056c18333661f71585851b18857d1a0d4c6c6b1b3d44b"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/kuala-lumpur/transit.json",
+     "bytes": 624086,
+     "sha256": "06041ff06750bb6a97ed9cf839cfb569bbec9c47e7ff5c17d0f106157730e8eb"
+    }
+   }
+  },
+  {
+   "id": "kyoto",
+   "name": "Kyoto",
+   "names": {
+    "es": "Kioto"
+   },
+   "country": "JP",
+   "continent": "AS",
+   "bbox": [
+    34.8906,
+    135.6356,
+    35.1236,
+    135.8628
+   ],
+   "timeZone": "Asia/Tokyo",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/kyoto/walk.bin",
+     "bytes": 7242128,
+     "sha256": "7945e62217c8a5720baddac4e80fa44f376bf06aec82cc0b884806b350f1f1a1"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/kyoto/drive.bin",
+     "bytes": 3831508,
+     "sha256": "7f8b1d9a5e690ea4f95656ada101c57346121bcef010bd3f70b914d47fc462e5"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/kyoto/places.bin",
+     "bytes": 1191572,
+     "sha256": "8a0f8967ece83d027079fe850eb5bfdc175bf51fb3d803fe53bcfdb53623d825"
+    }
+   }
+  },
+  {
+   "id": "las-vegas",
+   "name": "Las Vegas",
+   "country": "US",
+   "continent": "NA",
+   "bbox": [
+    35.8826,
+    -115.4071,
+    36.3581,
+    -114.8841
+   ],
+   "timeZone": "America/Los_Angeles",
+   "updated": "2026-12",
+   "source": "RTC Southern Nevada",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/las-vegas/walk.bin",
+     "bytes": 19124784,
+     "sha256": "c77f9810a828ecd56598ded3745f71ab5e00977d6c66b5b20494afd4c3b41052"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/las-vegas/drive.bin",
+     "bytes": 8255096,
+     "sha256": "62dc00381c42fb7c6ddc560e44dee47ac73ec4b8cb1d1390182bf84aa46dec15"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/las-vegas/places.bin",
+     "bytes": 1657084,
+     "sha256": "5d25060a2d7d29504153020d63611e9150d00a2dfe6f530640ba925fd55e6bdd"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/las-vegas/transit.json",
+     "bytes": 410211,
+     "sha256": "2061245f54c60eb9a6c1e1ad107694a0d633ad352cab4f3a8cbf52052a51755d"
+    }
+   }
+  },
+  {
+   "id": "lisbon",
+   "name": "Lisbon",
+   "names": {
+    "es": "Lisboa"
+   },
+   "country": "PT",
+   "continent": "EU",
+   "bbox": [
+    38.6743,
+    -9.4998,
+    38.8598,
+    -9.0647
+   ],
+   "timeZone": "Europe/Lisbon",
+   "updated": "2026-12",
+   "source": "Carris, Metropolitano de Lisboa, Carris Metropolitana, CP, Transtejo, Fertagus",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/lisbon/walk.bin",
+     "bytes": 9633956,
+     "sha256": "6ae7ce323a9d05b378726a9d37bc5507978fe7d72b9d3d583239b5083ce7cd97"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/lisbon/drive.bin",
+     "bytes": 4283920,
+     "sha256": "59da481c3de25350a1ca53e6d522e6e3c49fd290caa0d6c8e49c38d43d85a315"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/lisbon/places.bin",
+     "bytes": 2348708,
+     "sha256": "ec46ccff01bb0131f6d4002121e95fcee47d3d5a84c244f88cd959e4360c98fd"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/lisbon/transit.json",
+     "bytes": 1475970,
+     "sha256": "47bda2ceeccc6ec2e6dbf1fc34194d1422b369513590c2ba2e5c707ab9fa7f74"
+    }
+   }
+  },
+  {
+   "id": "london",
+   "name": "London",
+   "names": {
+    "es": "Londres"
+   },
+   "country": "GB",
+   "continent": "EU",
+   "bbox": [
+    51.269,
+    -0.5351,
+    51.713,
+    0.3261
+   ],
+   "timeZone": "Europe/London",
+   "updated": "2026-12",
+   "source": "Bus Open Data Service, UK Department for Transport (OGL v3.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/london/walk.bin",
+     "bytes": 45812956,
+     "sha256": "faf4bd796da98c1d0daf1065186bad5c2c0ed00e4da0a72a456329565fa0a7ff"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/london/drive.bin",
+     "bytes": 18048804,
+     "sha256": "8d5d23dce0c90bbc3fef5c7bb3a5487d41d306d94279aaedf25e2168f54b739e"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/london/places.bin",
+     "bytes": 7233908,
+     "sha256": "a609f2ae7bc564ad480df5754daec51aea85049819d62d4f38769dc99e3e3822"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/london/transit.json",
+     "bytes": 2947429,
+     "sha256": "d408820e62ebeddb57c35a37cc0093992f4968d901618efe7b118584b1318eeb"
+    }
+   }
+  },
+  {
+   "id": "los-angeles",
+   "name": "Los Angeles",
+   "names": {
+    "es": "Los Ángeles"
+   },
+   "country": "US",
+   "continent": "NA",
+   "bbox": [
+    33.6837,
+    -118.5095,
+    34.2248,
+    -117.9802
+   ],
+   "timeZone": "America/Los_Angeles",
+   "updated": "2026-12",
+   "source": "LA Metro, LADOT, Big Blue Bus, Metrolink, OCTA",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/los-angeles/walk.bin",
+     "bytes": 38494776,
+     "sha256": "f719dbd099c3db570c8d3903d622cfab9aa25f9e77ba8d8630ce7821fa8309d6"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/los-angeles/drive.bin",
+     "bytes": 16534504,
+     "sha256": "b7096a8be84c13deda7f349be5c837cfe562619610eaca52faeab00fada10204"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/los-angeles/places.bin",
+     "bytes": 2994392,
+     "sha256": "7612c625eddba4c2d00ccc7b9fad68d8abca220a3e464a29d6244d1b32d2263d"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/los-angeles/transit.json",
+     "bytes": 1627229,
+     "sha256": "3edaad57381f7a1a07fe636d7b6c14529a090986edecbd2639557003be2fbcee"
+    }
+   }
+  },
+  {
+   "id": "macau",
+   "name": "Macau",
+   "names": {
+    "es": "Macao"
+   },
+   "country": "MO",
+   "continent": "AS",
+   "bbox": [
+    22.1102,
+    113.5289,
+    22.217,
+    113.5922
+   ],
+   "timeZone": "Asia/Macau",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/macau/walk.bin",
+     "bytes": 855828,
+     "sha256": "79b51f980eb9d84a85e9d19379d49eaf61780589095718877f16393123db88c9"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/macau/drive.bin",
+     "bytes": 334952,
+     "sha256": "c29070560e988591153a6f99de94d1a681bca9617c8659e6645bea7bb1ad4984"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/macau/places.bin",
+     "bytes": 304848,
+     "sha256": "7cc3aa67ed9747c4ace6b7ec3858af3de73e48fdb99c9c2bc777aff689f0ee99"
+    }
+   }
+  },
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "country": "ES",
+   "continent": "EU",
+   "bbox": [
+    40.2861,
+    -3.8695,
+    40.5636,
+    -3.485
+   ],
+   "timeZone": "Europe/Madrid",
+   "updated": "2026-12",
+   "source": "CRTM: Metro de Madrid, EMT, Metro Ligero, Cercanías",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/madrid/walk.bin",
+     "bytes": 17379824,
+     "sha256": "d6c3f9d3f2445f30f39e1964d8ed50469af23835845c624e598a085d5429dc81"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/madrid/drive.bin",
+     "bytes": 3690220,
+     "sha256": "4e679cfc96c8da76e680343278e7a99564b3a7a8e3c819d64999eee344c66f21"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/madrid/places.bin",
+     "bytes": 2519388,
+     "sha256": "b5eb59e8614ecf005258cbe50491dc1c9d1d2305f552e1772861b18c8c39a920"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/madrid/transit.json",
+     "bytes": 804816,
+     "sha256": "2eca292ffe557afee740351574c82152de9976862dcbccfd23c6ddcd47ca5bd4"
+    }
+   }
+  },
+  {
+   "id": "mecca",
+   "name": "Mecca",
+   "names": {
+    "es": "La Meca"
+   },
+   "country": "SA",
+   "continent": "AS",
+   "bbox": [
+    21.2735,
+    39.737,
+    21.5678,
+    40.044
+   ],
+   "timeZone": "Asia/Riyadh",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/mecca/walk.bin",
+     "bytes": 1832736,
+     "sha256": "ddb7632a5b5f3f6231636eb3a10b7b595c3bb399c9d57022fc69893d298ec1e0"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/mecca/drive.bin",
+     "bytes": 1878796,
+     "sha256": "a878ba948744d56454d9c4a9eb48cb52f6a052f37c3d85d4772a973013b29a0c"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/mecca/places.bin",
+     "bytes": 213168,
+     "sha256": "dff0b4a016b7dddda02500f19ad3b74422e182d2c1b326de8ba297216e0e1ac0"
+    }
+   }
+  },
+  {
+   "id": "medina",
+   "name": "Medina",
+   "country": "SA",
+   "continent": "AS",
+   "bbox": [
+    24.1969,
+    39.1167,
+    24.6849,
+    39.978
+   ],
+   "timeZone": "Asia/Riyadh",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/medina/walk.bin",
+     "bytes": 2592192,
+     "sha256": "7ee774c34d311da06881a0fc287e27cd768599a857931ca2785204e1374447f6"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/medina/drive.bin",
+     "bytes": 2347120,
+     "sha256": "325997e872ebb6e831f7c68a16f59377913f7ed0d28e144d414d1d9e9e6445ec"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/medina/places.bin",
+     "bytes": 121656,
+     "sha256": "86c6b695bb5fdf7a565dca66a7b353a46eb55ae3d7b4efd64f89da01cb4bddd2"
+    }
+   }
+  },
+  {
+   "id": "mexico-city",
+   "name": "Mexico City",
+   "names": {
+    "es": "Ciudad de México"
+   },
+   "country": "MX",
+   "continent": "NA",
+   "bbox": [
+    19.2955,
+    -99.2827,
+    19.5465,
+    -98.9395
+   ],
+   "timeZone": "America/Mexico_City",
+   "updated": "2026-12",
+   "source": "GTFS estático de la Ciudad de México (SEMOVI / Datos Abiertos CDMX)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/mexico-city/walk.bin",
+     "bytes": 11004844,
+     "sha256": "aa7a8649576f37f638af1bf3930d47de8f81805dec2c0caca41ed734b2d6cfe3"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/mexico-city/drive.bin",
+     "bytes": 7772648,
+     "sha256": "9b5d8a5b2f0e9f7b00ba3f322a4c1c6a4e3fb3a39009ed994fe8f75486a6d7b8"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/mexico-city/places.bin",
+     "bytes": 2309104,
+     "sha256": "2a74376352873b363e3086e8f8b30b71460383eec551734345b7dbfe8beac9fa"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/mexico-city/transit.json",
+     "bytes": 1014825,
+     "sha256": "7e1046061cba6389c1f8597b0dba8b014fe22e3c439a2cb212a49a685f8698f6"
+    }
+   }
+  },
+  {
+   "id": "miami",
+   "name": "Miami",
+   "country": "US",
+   "continent": "NA",
+   "bbox": [
+    25.6445,
+    -80.3359,
+    25.87,
+    -80.1189
+   ],
+   "timeZone": "America/New_York",
+   "updated": "2026-12",
+   "source": "Miami-Dade Transit, City of Miami Beach, Tri-Rail, Brightline",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/miami/walk.bin",
+     "bytes": 8242684,
+     "sha256": "b3435b44e16970dcb48a735defe0931fc69d0f84c6e2dd79be72cf419410704e"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/miami/drive.bin",
+     "bytes": 2895192,
+     "sha256": "419082189969a261823df027c87cbfb3c6c90a73092633b16d2e73ca5bf21b84"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/miami/places.bin",
+     "bytes": 464940,
+     "sha256": "850a02351d979765446765cbab9a3980a9af3b094a67c13eb6373cb5b0a028fe"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/miami/transit.json",
+     "bytes": 456369,
+     "sha256": "74cae22727c09312faa7a3972c40bef05d208c88609b4e1d2122235400065356"
+    }
+   }
+  },
+  {
+   "id": "milan",
+   "name": "Milan",
+   "names": {
+    "es": "Milán"
+   },
+   "country": "IT",
+   "continent": "EU",
+   "bbox": [
+    45.3437,
+    8.9416,
+    45.5867,
+    9.3709
+   ],
+   "timeZone": "Europe/Rome",
+   "updated": "2026-12",
+   "source": "ATM / Comune di Milano (CC BY 4.0), Trenord",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/milan/walk.bin",
+     "bytes": 12472132,
+     "sha256": "6d4dca77b741051dc0f31e496466891a9e3803432bda42c71134255bb248769c"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/milan/drive.bin",
+     "bytes": 3047260,
+     "sha256": "749604f5a1c39bf2972247cc7442b7c9a8bd3d3a29b1c8fd0c659c62e5ae2466"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/milan/places.bin",
+     "bytes": 1860684,
+     "sha256": "4139d3102e8b3b179da234969562143c952602a3e58e875a5520e04b2cea48b8"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/milan/transit.json",
+     "bytes": 677084,
+     "sha256": "a2ed6589d0153e4a0b666864fde30b7eabf85dfb6446202371c7b41b8e849b47"
+    }
+   }
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "names": {
+    "es": "Bombay"
+   },
+   "country": "IN",
+   "continent": "AS",
+   "bbox": [
+    18.8793,
+    72.7823,
+    19.2852,
+    73.0686
+   ],
+   "timeZone": "Asia/Kolkata",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/mumbai/walk.bin",
+     "bytes": 3803100,
+     "sha256": "cd5f671bfc35be454ddb65077f47a42d0545b942058b2c228d2cfccdb99c1b15"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/mumbai/drive.bin",
+     "bytes": 3467668,
+     "sha256": "19122569b67a1a8af04086dcb75f01f88136fcc5f76105adb73e68fb73a88345"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/mumbai/places.bin",
+     "bytes": 769596,
+     "sha256": "e6d27b9745c65fe613fab5aaeca16466edcfa1712f6e7561f792493476646062"
+    }
+   }
+  },
+  {
+   "id": "munich",
+   "name": "Munich",
+   "names": {
+    "es": "Múnich"
+   },
+   "country": "DE",
+   "continent": "EU",
+   "bbox": [
+    48.0327,
+    11.3708,
+    48.2637,
+    11.7676
+   ],
+   "timeZone": "Europe/Berlin",
+   "updated": "2026-12",
+   "source": "MVG, MVV München",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/munich/walk.bin",
+     "bytes": 15299748,
+     "sha256": "934aaba7118133880dfe1e1bf1fe02a7f5ba1e36fc34beb5c540ac926866b05e"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/munich/drive.bin",
+     "bytes": 2492036,
+     "sha256": "214d0d1a1f32869660a15a6f1ed6092fa523f3fe6feb196249a214863198b5a9"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/munich/places.bin",
+     "bytes": 1818776,
+     "sha256": "9bf1ded126227cda709ec6d7f0b13c12c39e99e4a0da8423789a2d7108e28daa"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/munich/transit.json",
+     "bytes": 781992,
+     "sha256": "f0efaf7cbb8ac3d577baf54c4f4310e8761c2cf69b9859f3cb1c75c182191c17"
+    }
+   }
+  },
+  {
+   "id": "new-york",
+   "name": "New York",
+   "names": {
+    "es": "Nueva York"
+   },
+   "country": "US",
+   "continent": "NA",
+   "bbox": [
+    40.4962,
+    -74.2909,
+    40.9378,
+    -73.6653
+   ],
+   "timeZone": "America/New_York",
+   "updated": "2026-12",
+   "source": "MTA, PATH, NYC Ferry, Staten Island Ferry",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/new-york/walk.bin",
+     "bytes": 47098132,
+     "sha256": "6af437f2651db1bac9ec35c93a63624078a60f11f73bc43538cbe67dc7ba7234"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/new-york/drive.bin",
+     "bytes": 11162356,
+     "sha256": "9acc933783dd966299d859e600df1bb35762b8003b8d979494b9a7f4ddfe2a16"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/new-york/places.bin",
+     "bytes": 5010496,
+     "sha256": "c9185f4f00c35db217c8a4ebdb67e511773dab128134747359161c492b028817"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/new-york/transit.json",
+     "bytes": 2292737,
+     "sha256": "abffedaebd8bc1b0f66a07653b5c60a5fe941e64a38c8dba0ec4f807ef9a736e"
+    }
+   }
+  },
+  {
+   "id": "orlando",
+   "name": "Orlando",
+   "country": "US",
+   "continent": "NA",
+   "bbox": [
+    28.2756,
+    -81.6627,
+    28.6711,
+    -81.1785
+   ],
+   "timeZone": "America/New_York",
+   "updated": "2026-12",
+   "source": "LYNX, SunRail",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/orlando/walk.bin",
+     "bytes": 15117400,
+     "sha256": "f408470bdb1847afc2869dfe4e11b8505ef0f7223cf134b3cd52e5f56c88c5fc"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/orlando/drive.bin",
+     "bytes": 6846812,
+     "sha256": "f0dbf1047f7817ca82718664b26f7a0f725d73cfe667a325ba24477c4e3e0b6f"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/orlando/places.bin",
+     "bytes": 1125064,
+     "sha256": "d27d42cce6df8e4055663980924afdf22782aa2bea3aa3d8ffc61b1f584b9146"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/orlando/transit.json",
+     "bytes": 331885,
+     "sha256": "e6d86217c5858e97959e709fd1938b17f2ac1dbd5dc226cc5bc89a53840db928"
+    }
+   }
+  },
+  {
+   "id": "osaka",
+   "name": "Osaka",
+   "country": "JP",
+   "continent": "AS",
+   "bbox": [
+    34.5402,
+    135.3441,
+    34.8189,
+    135.6361
+   ],
+   "timeZone": "Asia/Tokyo",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/osaka/walk.bin",
+     "bytes": 18283560,
+     "sha256": "f9fb395389eaa5a99920d5ec2f83203d9f914b5795accfd50c03b1cf03a6e5cf"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/osaka/drive.bin",
+     "bytes": 10540812,
+     "sha256": "6bba9523cf332eedda5190818d1a7acd04b69ce73254c262ff787812870ff291"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/osaka/places.bin",
+     "bytes": 3289660,
+     "sha256": "e2a75132c3465b323e41ee330fd943ff3692a8ff9a105c283211f05b6279edb4"
+    }
+   }
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "names": {
+    "es": "París"
+   },
+   "country": "FR",
+   "continent": "EU",
+   "bbox": [
+    48.6494,
+    2.0588,
+    49.0406,
+    2.7858
+   ],
+   "timeZone": "Europe/Paris",
+   "updated": "2026-12",
+   "source": "Île-de-France Mobilités (ODbL)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/paris/walk.bin",
+     "bytes": 41224856,
+     "sha256": "b6423583554e6326de518b864e055082a86b4ac1b395d196a9eb465acf036e32"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/paris/drive.bin",
+     "bytes": 10960020,
+     "sha256": "b83e950adf2461cc4079e78a0c715bf0e0a9653a08e4b40c18dfb6e7c163bbac"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/paris/places.bin",
+     "bytes": 7173552,
+     "sha256": "05ac24ddedaf5f2da6b10ba072eb60e6fa6bc1f43f037524e829201e107f44fd"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/paris/transit.json",
+     "bytes": 3351218,
+     "sha256": "3db4e5dec845efb9bc0bfd16b3b6f1fcc14013b1a33d60c304cbc8d6566be249"
+    }
+   }
+  },
+  {
+   "id": "pattaya",
+   "name": "Pattaya",
+   "country": "TH",
+   "continent": "AS",
+   "bbox": [
+    12.727,
+    100.8566,
+    13.037,
+    101.0469
+   ],
+   "timeZone": "Asia/Bangkok",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/pattaya/walk.bin",
+     "bytes": 1629176,
+     "sha256": "f45a8b44ba10f94567c8f5d1a10116856b3631feaebad388372c385e3337312e"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/pattaya/drive.bin",
+     "bytes": 1584828,
+     "sha256": "73d5900bc258667a8ca7b0a24d96d61e7837c67e8e4472bd71944e3d64409a73"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/pattaya/places.bin",
+     "bytes": 410556,
+     "sha256": "ed41a966d5b53f102b84b5588e079a8d1afeba171feaa6cbaf2c2ea600a4fefb"
+    }
+   }
+  },
+  {
+   "id": "phuket",
+   "name": "Phuket",
+   "country": "TH",
+   "continent": "AS",
+   "bbox": [
+    7.7581,
+    98.2588,
+    8.2046,
+    98.445
+   ],
+   "timeZone": "Asia/Bangkok",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/phuket/walk.bin",
+     "bytes": 2409804,
+     "sha256": "786b832b25371c28e488af73ff3ff6a92911ca3c9099906c1da873d947c7df47"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/phuket/drive.bin",
+     "bytes": 1668364,
+     "sha256": "e8809d3510e62085c918bfec3f48ea49cafc359aeff506e3b3b281aad44822ad"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/phuket/places.bin",
+     "bytes": 359876,
+     "sha256": "40853559b9280b4a7e9164134d962a07cca53f6a8ed65a5bdb0e53c0eb187cca"
+    }
+   }
+  },
+  {
+   "id": "prague",
+   "name": "Prague",
+   "names": {
+    "es": "Praga"
+   },
+   "country": "CZ",
+   "continent": "EU",
+   "bbox": [
+    49.9257,
+    14.1897,
+    50.1945,
+    14.74
+   ],
+   "timeZone": "Europe/Prague",
+   "updated": "2026-12",
+   "source": "PID, Prague Integrated Transport (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/prague/walk.bin",
+     "bytes": 14068836,
+     "sha256": "f1bffae82b857609800dc44e140c6f31233f06ef774cf03bb4cd6d40ab1b9fda"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/prague/drive.bin",
+     "bytes": 3470360,
+     "sha256": "9d257e7b3c129ff695d58b4bc0eb4a0ed3204d3e4b33c3c7fdf13c6271193c6f"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/prague/places.bin",
+     "bytes": 1469480,
+     "sha256": "6cebcc7572c18f1aa03b7d085c77066aade81bcedc743cb5242a9a7a4333f902"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/prague/transit.json",
+     "bytes": 153154,
+     "sha256": "1291b3716cc31668f556de6a230645cc211840364adeccadbab797502788f4d2"
+    }
+   }
+  },
+  {
+   "id": "rio-de-janeiro",
+   "name": "Rio de Janeiro",
+   "names": {
+    "es": "Río de Janeiro"
+   },
+   "country": "BR",
+   "continent": "SA",
+   "bbox": [
+    -23.076,
+    -43.6126,
+    -22.7678,
+    -43.1526
+   ],
+   "timeZone": "America/Sao_Paulo",
+   "updated": "2026-12",
+   "source": "Secretaria Municipal de Transportes do Rio de Janeiro (dados.mobilidade.rio)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/rio-de-janeiro/walk.bin",
+     "bytes": 7072168,
+     "sha256": "e473ed0c4f046c991b5ed6d1961f0ec484275b6fceb747a5cb2f83207cf7b8f2"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/rio-de-janeiro/drive.bin",
+     "bytes": 5348576,
+     "sha256": "6983508b969810f207a1d6546f3842b88818e7e6201e0baedaabca62f088fe36"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/rio-de-janeiro/places.bin",
+     "bytes": 1645152,
+     "sha256": "8912d17c60c836f24b59e9d2e462bec2218af0a56338ce1bad4fabdcbb712b8c"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/rio-de-janeiro/transit.json",
+     "bytes": 1612846,
+     "sha256": "c031015b03168931a4d51ea6ec9171c3d47cbd8a2ff5e1d1b051eade93c7f12a"
+    }
+   }
+  },
+  {
+   "id": "rome",
+   "name": "Rome",
+   "names": {
+    "es": "Roma"
+   },
+   "country": "IT",
+   "continent": "EU",
+   "bbox": [
+    41.7216,
+    12.1824,
+    42.0654,
+    12.698
+   ],
+   "timeZone": "Europe/Rome",
+   "updated": "2026-12",
+   "source": "Roma Servizi per la Mobilità (CC BY 3.0 IT)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/rome/walk.bin",
+     "bytes": 11589484,
+     "sha256": "dd3f508ee5b243ebbc9d80b56073be0ab1faabdcea87de41e7e70b594b2c0c55"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/rome/drive.bin",
+     "bytes": 3876524,
+     "sha256": "0fbfa592edba0c2a5d248936a3b6fe80f0f68fee34e5276074d68d1264629b3d"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/rome/places.bin",
+     "bytes": 1922368,
+     "sha256": "a2885a3b7e24a03f4b194ba192881d915fc449490a26736a419c5915db49bd34"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/rome/transit.json",
+     "bytes": 1190238,
+     "sha256": "2d30594152d261e27286cc9cfc2a2ce70a0efa82652e5692110ed58a7af3a491"
+    }
+   }
+  },
+  {
+   "id": "san-francisco",
+   "name": "San Francisco",
+   "country": "US",
+   "continent": "NA",
+   "bbox": [
+    37.5898,
+    -122.5366,
+    37.8547,
+    -122.3638
+   ],
+   "timeZone": "America/Los_Angeles",
+   "updated": "2026-12",
+   "source": "SFMTA Muni, BART, Caltrain, Golden Gate Transit, SF Bay Ferry",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/san-francisco/walk.bin",
+     "bytes": 7147888,
+     "sha256": "bb2b05fc8015f8ec1a8b28e4e819ad89c066c3ec672d121258de7973ff1abc28"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/san-francisco/drive.bin",
+     "bytes": 1745032,
+     "sha256": "6db18bf2e34bf9e0606637f18f6425242170beac4197d2b170a7b9909eec74bd"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/san-francisco/places.bin",
+     "bytes": 930908,
+     "sha256": "638636d4913c76c2650f3f447b6a757f8df96836319aacaa97f0dbe74a333dc2"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/san-francisco/transit.json",
+     "bytes": 405108,
+     "sha256": "f7d9cc2bc1b7cc8954e4093d6cb3efa6bf1ba75ca4fed44d216772dce736a278"
+    }
+   }
+  },
+  {
+   "id": "seoul",
+   "name": "Seoul",
+   "names": {
+    "es": "Seúl"
+   },
+   "country": "KR",
+   "continent": "AS",
+   "bbox": [
+    37.3727,
+    126.7294,
+    37.7315,
+    127.2357
+   ],
+   "timeZone": "Asia/Seoul",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/seoul/walk.bin",
+     "bytes": 17487500,
+     "sha256": "b9612e4b10a8c74c083e52e235ccb907efa588e7a6bef724700f5a0e25b276b4"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/seoul/drive.bin",
+     "bytes": 9528524,
+     "sha256": "b43303abd7d2229e2821e6c7952b2ed7d3117a7753814b41de8fd58499fe1c15"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/seoul/places.bin",
+     "bytes": 7183844,
+     "sha256": "d026e9721c466c651b847bd2cd9a0d21c98266109e44c41fcaec168241ad5bba"
+    }
+   }
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "names": {
+    "es": "Singapur"
+   },
+   "country": "SG",
+   "continent": "AS",
+   "bbox": [
+    1.2405,
+    103.6058,
+    1.4704,
+    104.0396
+   ],
+   "timeZone": "Asia/Singapore",
+   "updated": "2026-12",
+   "source": "Unofficial Singapore GTFS by Vorld, from LTA DataMall data",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/singapore/walk.bin",
+     "bytes": 13937616,
+     "sha256": "85d861ca1f15a91aa1205e774e2198b5579053f01195a8875c50078b25d868ac"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/singapore/drive.bin",
+     "bytes": 4108736,
+     "sha256": "b2958b76762e8b378d211d02c7eb24d85fbba37775ad23b9411f32d97cb062dd"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/singapore/places.bin",
+     "bytes": 1407252,
+     "sha256": "e9439a0cd1d894aa47f9ee3a35711f6e6df5a275b46ec9aa1dc4519623407d28"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/singapore/transit.json",
+     "bytes": 650558,
+     "sha256": "271edf915c83820354b5d4fbc93c8818f40787a77f8e16a65002f80657ff75f5"
+    }
+   }
+  },
+  {
+   "id": "sydney",
+   "name": "Sydney",
+   "names": {
+    "es": "Sídney"
+   },
+   "country": "AU",
+   "continent": "OC",
+   "bbox": [
+    -34.0661,
+    150.9365,
+    -33.688,
+    151.3174
+   ],
+   "timeZone": "Australia/Sydney",
+   "updated": "2026-12",
+   "source": "Transport for NSW (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/sydney/walk.bin",
+     "bytes": 17480228,
+     "sha256": "f2e1fc92dbbbf149da95e2f596a3c982d17a0bbf02607cef4512a62c17abd4bf"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/sydney/drive.bin",
+     "bytes": 5227500,
+     "sha256": "544f024fe5864088402208d14d118c4f17e78795c7d1717a784ebd99db225655"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/sydney/places.bin",
+     "bytes": 2041416,
+     "sha256": "5d973238343e1181ea67a29a70154ec591fe885e3513d183e86d8d83025d92b1"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/sydney/transit.json",
+     "bytes": 4058162,
+     "sha256": "9f79dfa23d1c5f84d05d734d6a99f667cd2abfa232e7329a3b82ba4ccb88652a"
+    }
+   }
+  },
+  {
+   "id": "taipei",
+   "name": "Taipei",
+   "names": {
+    "es": "Taipéi"
+   },
+   "country": "TW",
+   "continent": "AS",
+   "bbox": [
+    24.909,
+    121.1921,
+    25.2528,
+    121.7139
+   ],
+   "timeZone": "Asia/Taipei",
+   "updated": "2026-12",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/taipei/walk.bin",
+     "bytes": 14521820,
+     "sha256": "7fa3dcb802409d25823fb6b33f00c75fc30e933a0f73a75bb63aa0a11be6f605"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/taipei/drive.bin",
+     "bytes": 7426552,
+     "sha256": "d5078aa891f3a1594020870b291cd1cb63548d27805d3bf08db575ed062ffac9"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/taipei/places.bin",
+     "bytes": 3922812,
+     "sha256": "931cf3379885774e8fe2e5e9080ec3c56d70d446f9fa3c60d5b513c4af0caf5a"
+    }
+   }
+  },
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "names": {
+    "es": "Tokio"
+   },
+   "country": "JP",
+   "continent": "AS",
+   "bbox": [
+    35.5525,
+    139.6012,
+    35.8008,
+    139.9461
+   ],
+   "timeZone": "Asia/Tokyo",
+   "updated": "2026-12",
+   "source": "Tokyo Metropolitan Bureau of Transportation, Toei (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/tokyo/walk.bin",
+     "bytes": 24659588,
+     "sha256": "2f7111dbaed62fe4ce44ee185f29eb24e03503cd76ca37b4586cb87ec214ffee"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/tokyo/drive.bin",
+     "bytes": 11851252,
+     "sha256": "16baa3c5a2d97b98e1db67b5c059d32a661fed343802c73f4c652f4c87dd7351"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/tokyo/places.bin",
+     "bytes": 4587868,
+     "sha256": "57767f996f0291533a339e571da62eea56b50c7912a15c953411c7314aad352d"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/tokyo/transit.json",
+     "bytes": 532599,
+     "sha256": "22c28c210ed77b186acaa3e4ebfed9c84ee8ce7a09397fa766e1b77412e5cae5"
+    }
+   }
+  },
+  {
+   "id": "toronto",
+   "name": "Toronto",
+   "country": "CA",
+   "continent": "NA",
+   "bbox": [
+    43.5739,
+    -79.6639,
+    43.8865,
+    -79.1107
+   ],
+   "timeZone": "America/Toronto",
+   "updated": "2026-12",
+   "source": "TTC (Open Government Licence – Toronto), GO Transit, UP Express",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/toronto/walk.bin",
+     "bytes": 22479484,
+     "sha256": "c9667c6e6f7d0827ac3e3d31e9a464fa109a26a744634d0e3b3f676c164b7074"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/toronto/drive.bin",
+     "bytes": 5722848,
+     "sha256": "ad5efe28b21475ac559e64df97b5a9a65220726bf471ac7e4c064de0557fee0e"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/toronto/places.bin",
+     "bytes": 2585796,
+     "sha256": "9e2cb0377e1a19fa387c4be5b413283c0c284e3942e9822882454d0e3b4db314"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/toronto/transit.json",
+     "bytes": 1692140,
+     "sha256": "5569a5be7fa86eb2c09ceaad4fa1acd8577a7f389e1ea34c153f6022f9474de9"
+    }
+   }
+  },
+  {
+   "id": "venice",
+   "name": "Venice",
+   "names": {
+    "es": "Venecia"
+   },
+   "country": "IT",
+   "continent": "EU",
+   "bbox": [
+    45.4108,
+    12.18,
+    45.5253,
+    12.3706
+   ],
+   "timeZone": "Europe/Rome",
+   "updated": "2026-12",
+   "source": "ACTV / AVM Venezia, Alilaguna",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/venice/walk.bin",
+     "bytes": 1705300,
+     "sha256": "55c11625089416928e3985036e5866d8c0c2ecbfa0f75c0a45f330b8d5f8f204"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/venice/drive.bin",
+     "bytes": 421532,
+     "sha256": "d01e27664611c90766a583755c2308a22aee9814dacd0bb521f0615025ee8f42"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/venice/places.bin",
+     "bytes": 418512,
+     "sha256": "fb1088766bf7b6fa6bc5a0c4c0eaa29fd40400353c2ae02089768f22dd5db0fd"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/venice/transit.json",
+     "bytes": 459841,
+     "sha256": "2702cd3804dbd13547d4fb36828f0a4733a760acdba9a8f3de75467c36e6a3b1"
+    }
+   }
+  },
+  {
+   "id": "vienna",
+   "name": "Vienna",
+   "names": {
+    "es": "Viena"
+   },
+   "country": "AT",
+   "continent": "EU",
+   "bbox": [
+    48.1028,
+    16.1536,
+    48.3437,
+    16.6149
+   ],
+   "timeZone": "Europe/Vienna",
+   "updated": "2026-12",
+   "source": "Wiener Linien (CC BY 4.0)",
+   "files": {
+    "walk.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/vienna/walk.bin",
+     "bytes": 12759712,
+     "sha256": "2ab08d1d7343472607cc8e28da559cdc79b4676acf3c462d32fecb16e7c3a60a"
+    },
+    "drive.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/vienna/drive.bin",
+     "bytes": 2171416,
+     "sha256": "8ee66dbee83112d564ccdded03d8f91bcd34cfa023df2d5d60bb2a2eeeed4a57"
+    },
+    "places.bin": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/vienna/places.bin",
+     "bytes": 1914056,
+     "sha256": "07cd34d2082aeb90201b0760f3ed85dc3acaa99e950ff31a11739503e95c8a86"
+    },
+    "transit.json": {
+     "url": "https://raw.githubusercontent.com/toorulalo/dayout-cities/main/vienna/transit.json",
+     "bytes": 625158,
+     "sha256": "a0172dad52e41cd1300bbb89e3a93a336807c3fdec7ea3d0d0387a9e0726dfac"
+    }
+   }
+  }
+ ]
+}
