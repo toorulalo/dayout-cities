@@ -7,6 +7,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 - `catalog.json`: the list of available cities. The app reads it from
   `https://raw.githubusercontent.com/toorulalo/dayout-cities/main/catalog.json`.
   Each city lists its files with their size and SHA-256; the app verifies every file before installing it.
+- `catalog.signed`: the same list with a signature (Ed25519). Dayout 1.0 and later read this one and refuse a list that is not signed by the app's maker; `catalog.json` stays for reading.
 - One folder per city (`mexico-city/`), with:
   - `walk.bin`: walking street network
   - `drive.bin`: driving street network
@@ -14,7 +15,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
   - `transit.json`: public transit (when the city has open GTFS data that may be redistributed)
 - A file sits at `<city>/<first 8 hex digits of its SHA-256>/<file>`, so a file never changes under its address: a rebuilt file gets a new address and the catalog points to it. The first cities published keep their files directly in `<city>/`.
 
-556 cities, 7.96 GB in total; 69 include public transit. Every pack has `walk.bin`, `drive.bin` and `places.bin`.
+556 cities, 7.97 GB in total; 88 include public transit. Every pack has `walk.bin`, `drive.bin` and `places.bin`.
 
 ### North America (163)
 
@@ -57,7 +58,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Curaçao (`curacao`) | CW | 2.6 MB | no |
 | Dallas–Fort Worth (`dallas`) | US | 63.8 MB | no |
 | Denver (`denver`) | US | 62.0 MB | no |
-| Detroit (`detroit`) | US | 63.9 MB | no |
+| Detroit (`detroit`) | US | 64.2 MB | yes |
 | Durango (`durango`) | MX | 4.1 MB | no |
 | Edmonton (`edmonton`) | CA | 20.8 MB | no |
 | Ensenada (`ensenada`) | MX | 2.7 MB | no |
@@ -82,7 +83,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | La Paz, Baja California Sur (`la-paz-mx`) | MX | 1.7 MB | no |
 | Las Vegas (`las-vegas`) | US | 29.4 MB | yes |
 | León (`leon`) | MX | 10.3 MB | no |
-| Los Angeles (`los-angeles`) | US | 59.7 MB | yes |
+| Los Angeles (`los-angeles`) | US | 59.6 MB | yes |
 | Los Cabos (`los-cabos`) | MX | 2.5 MB | no |
 | Los Mochis (`los-mochis`) | MX | 1.9 MB | no |
 | Louisville (`louisville`) | US | 17.9 MB | no |
@@ -108,7 +109,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | New Orleans (`new-orleans`) | US | 9.2 MB | no |
 | New York (`new-york`) | US | 65.6 MB | yes |
 | Nogales (`nogales`) | MX | 2.0 MB | no |
-| Norfolk & Virginia Beach (`norfolk`) | US | 15.9 MB | no |
+| Norfolk & Virginia Beach (`norfolk`) | US | 16.2 MB | yes |
 | Nuevo Laredo & Laredo (`nuevo-laredo`) | MX | 5.5 MB | no |
 | Oakland & East Bay (`oakland`) | US | 20.1 MB | yes |
 | Oaxaca (`oaxaca`) | MX | 6.4 MB | no |
@@ -138,12 +139,12 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Reynosa & McAllen (`reynosa`) | MX | 13.4 MB | no |
 | Richmond (`richmond`) | US | 20.1 MB | no |
 | Riverside & San Bernardino (`riverside`) | US | 17.5 MB | no |
-| Sacramento (`sacramento`) | US | 24.7 MB | no |
+| Sacramento (`sacramento`) | US | 24.9 MB | yes |
 | Salt Lake City (`salt-lake-city`) | US | 28.7 MB | no |
 | Saltillo (`saltillo`) | MX | 5.7 MB | no |
 | San Antonio (`san-antonio`) | US | 25.3 MB | no |
 | San Cristóbal de las Casas (`san-cristobal`) | MX | 2.2 MB | no |
-| San Diego (`san-diego`) | US | 26.1 MB | no |
+| San Diego (`san-diego`) | US | 26.5 MB | yes |
 | San Francisco (`san-francisco`) | US | 10.2 MB | yes |
 | San Jose, California (`san-jose`) | US | 37.2 MB | no |
 | San José, Costa Rica (`san-jose-cr`) | CR | 9.9 MB | no |
@@ -166,7 +167,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Tijuana (`tijuana`) | MX | 10.5 MB | no |
 | Tlaxcala (`tlaxcala`) | MX | 5.8 MB | no |
 | Toluca (`toluca`) | MX | 14.2 MB | no |
-| Toronto (`toronto`) | CA | 32.5 MB | yes |
+| Toronto (`toronto`) | CA | 32.6 MB | yes |
 | Torreón (`torreon`) | MX | 8.1 MB | no |
 | Tucson (`tucson`) | US | 19.9 MB | no |
 | Tulum (`tulum`) | MX | 0.5 MB | no |
@@ -192,7 +193,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Asunción (`asuncion`) | PY | 12.1 MB | no |
 | Bariloche (`bariloche`) | AR | 1.3 MB | no |
 | Barranquilla (`barranquilla`) | CO | 5.4 MB | no |
-| Belo Horizonte (`belo-horizonte`) | BR | 19.0 MB | no |
+| Belo Horizonte (`belo-horizonte`) | BR | 20.5 MB | yes |
 | Belém (`belem`) | BR | 4.5 MB | no |
 | Bogotá (`bogota`) | CO | 23.7 MB | no |
 | Brasília (`brasilia`) | BR | 17.8 MB | no |
@@ -202,7 +203,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Campinas (`campinas`) | BR | 14.6 MB | no |
 | Caracas (`caracas`) | VE | 6.0 MB | no |
 | Cartagena (`cartagena`) | CO | 3.9 MB | no |
-| Cochabamba (`cochabamba`) | BO | 8.1 MB | no |
+| Cochabamba (`cochabamba`) | BO | 10.2 MB | yes |
 | Concepción (`concepcion`) | CL | 4.5 MB | no |
 | Cuenca (`cuenca`) | EC | 5.1 MB | no |
 | Curitiba (`curitiba`) | BR | 15.1 MB | no |
@@ -251,18 +252,18 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 |------|---------|------|---------|
 | A Coruña (`a-coruna`) | ES | 5.2 MB | no |
 | Alicante (`alicante`) | ES | 10.4 MB | no |
-| Amsterdam (`amsterdam`) | NL | 13.5 MB | yes |
+| Amsterdam (`amsterdam`) | NL | 13.1 MB | yes |
 | Antwerp (`antwerp`) | BE | 9.6 MB | no |
 | Athens (`athens`) | GR | 17.8 MB | yes |
 | Barcelona (`barcelona`) | ES | 15.2 MB | yes |
 | Bari (`bari`) | IT | 5.1 MB | no |
 | Basel (`basel`) | CH | 11.0 MB | no |
 | Belfast (`belfast`) | GB | 10.9 MB | no |
-| Belgrade (`belgrade`) | RS | 12.3 MB | no |
-| Bergen (`bergen`) | NO | 9.3 MB | no |
-| Berlin (`berlin`) | DE | 53.4 MB | yes |
+| Belgrade (`belgrade`) | RS | 13.0 MB | yes |
+| Bergen (`bergen`) | NO | 9.9 MB | yes |
+| Berlin (`berlin`) | DE | 52.8 MB | yes |
 | Bern (`bern`) | CH | 10.8 MB | no |
-| Bilbao (`bilbao`) | ES | 11.6 MB | no |
+| Bilbao (`bilbao`) | ES | 12.2 MB | yes |
 | Birmingham (`birmingham`) | GB | 32.1 MB | no |
 | Bologna (`bologna`) | IT | 6.9 MB | no |
 | Bordeaux (`bordeaux`) | FR | 15.5 MB | no |
@@ -282,15 +283,15 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Cluj-Napoca (`cluj`) | RO | 3.1 MB | no |
 | Cologne (`cologne`) | DE | 28.8 MB | yes |
 | Copenhagen & Malmö (`copenhagen`) | DK | 26.2 MB | no |
-| Cork (`cork`) | IE | 9.6 MB | no |
+| Cork (`cork`) | IE | 9.8 MB | yes |
 | Cádiz & Jerez (`cadiz`) | ES | 4.9 MB | yes |
 | Córdoba (`cordoba`) | ES | 2.6 MB | no |
 | Dresden (`dresden`) | DE | 15.6 MB | yes |
-| Dublin (`dublin`) | IE | 17.5 MB | yes |
+| Dublin (`dublin`) | IE | 18.1 MB | yes |
 | Dubrovnik (`dubrovnik`) | HR | 0.9 MB | no |
 | Düsseldorf (`dusseldorf`) | DE | 38.8 MB | yes |
 | Edinburgh (`edinburgh`) | GB | 15.8 MB | no |
-| Eindhoven (`eindhoven`) | NL | 12.2 MB | no |
+| Eindhoven (`eindhoven`) | NL | 12.4 MB | yes |
 | Faro & Algarve (`faro`) | PT | 7.9 MB | no |
 | Florence (`florence`) | IT | 5.6 MB | yes |
 | Frankfurt (`frankfurt`) | DE | 29.2 MB | yes |
@@ -303,7 +304,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Granada (`granada`) | ES | 8.9 MB | no |
 | Hamburg (`hamburg`) | DE | 39.2 MB | yes |
 | Hanover (`hanover`) | DE | 13.7 MB | no |
-| Helsinki (`helsinki`) | FI | 33.6 MB | no |
+| Helsinki (`helsinki`) | FI | 34.5 MB | yes |
 | Heraklion (`heraklion`) | GR | 3.4 MB | no |
 | Ibiza (`ibiza`) | ES | 3.2 MB | no |
 | Innsbruck (`innsbruck`) | AT | 6.1 MB | no |
@@ -311,7 +312,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Kazan (`kazan`) | RU | 9.3 MB | no |
 | Kharkiv (`kharkiv`) | UA | 9.1 MB | no |
 | Kotor & Budva (`kotor`) | ME | 1.7 MB | no |
-| Kraków (`krakow`) | PL | 26.5 MB | no |
+| Kraków (`krakow`) | PL | 27.1 MB | yes |
 | Kyiv (`kyiv`) | UA | 27.5 MB | no |
 | Lanzarote (`lanzarote`) | ES | 2.8 MB | no |
 | Lausanne (`lausanne`) | CH | 8.6 MB | no |
@@ -336,7 +337,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Minsk (`minsk`) | BY | 22.4 MB | no |
 | Montpellier (`montpellier`) | FR | 10.3 MB | no |
 | Moscow (`moscow`) | RU | 67.7 MB | no |
-| Munich (`munich`) | DE | 20.4 MB | yes |
+| Munich (`munich`) | DE | 20.3 MB | yes |
 | Murcia (`murcia`) | ES | 6.7 MB | no |
 | Mykonos (`mykonos`) | GR | 0.5 MB | no |
 | Málaga (`malaga`) | ES | 9.9 MB | no |
@@ -348,7 +349,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Nottingham (`nottingham`) | GB | 13.6 MB | no |
 | Nuremberg (`nuremberg`) | DE | 14.8 MB | yes |
 | Odesa (`odesa`) | UA | 4.8 MB | no |
-| Oslo (`oslo`) | NO | 23.5 MB | no |
+| Oslo (`oslo`) | NO | 24.5 MB | yes |
 | Oviedo & Gijón (`oviedo`) | ES | 8.7 MB | yes |
 | Oxford (`oxford`) | GB | 7.4 MB | yes |
 | Palermo (`palermo`) | IT | 4.9 MB | no |
@@ -357,12 +358,12 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Paris (`paris`) | FR | 62.7 MB | yes |
 | Porto (`porto`) | PT | 19.3 MB | no |
 | Poznań (`poznan`) | PL | 13.2 MB | no |
-| Prague (`prague`) | CZ | 19.2 MB | yes |
+| Prague (`prague`) | CZ | 20.5 MB | yes |
 | Reykjavík (`reykjavik`) | IS | 4.7 MB | no |
 | Rhodes (`rhodes`) | GR | 3.5 MB | no |
 | Riga (`riga`) | LV | 14.4 MB | yes |
-| Rome (`rome`) | IT | 18.6 MB | yes |
-| Rotterdam & The Hague (`rotterdam`) | NL | 39.7 MB | no |
+| Rome (`rome`) | IT | 18.7 MB | yes |
+| Rotterdam & The Hague (`rotterdam`) | NL | 40.7 MB | yes |
 | Saint Petersburg (`saint-petersburg`) | RU | 44.0 MB | no |
 | Salamanca (`salamanca`) | ES | 4.9 MB | no |
 | Salzburg (`salzburg`) | AT | 9.6 MB | no |
@@ -381,13 +382,13 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Strasbourg (`strasbourg`) | FR | 9.6 MB | no |
 | Stuttgart (`stuttgart`) | DE | 34.6 MB | yes |
 | Tallinn (`tallinn`) | EE | 9.1 MB | no |
-| Tenerife (`tenerife`) | ES | 10.8 MB | no |
+| Tenerife (`tenerife`) | ES | 11.6 MB | yes |
 | Thessaloniki (`thessaloniki`) | GR | 8.6 MB | no |
-| Tirana (`tirana`) | AL | 5.4 MB | no |
+| Tirana (`tirana`) | AL | 5.4 MB | yes |
 | Toledo (`toledo`) | ES | 2.4 MB | no |
 | Toulouse (`toulouse`) | FR | 19.8 MB | no |
 | Turin (`turin`) | IT | 15.2 MB | no |
-| Utrecht (`utrecht`) | NL | 14.4 MB | no |
+| Utrecht (`utrecht`) | NL | 14.8 MB | yes |
 | Valencia (`valencia`) | ES | 17.5 MB | no |
 | Valladolid (`valladolid`) | ES | 3.9 MB | no |
 | Venice (`venice`) | IT | 3.0 MB | yes |
@@ -420,7 +421,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Bali (`bali`) | ID | 11.8 MB | no |
 | Bandar Seri Begawan (`brunei`) | BN | 3.1 MB | no |
 | Bandung (`bandung`) | ID | 20.5 MB | no |
-| Bangkok (`bangkok`) | TH | 50.3 MB | yes |
+| Bangkok (`bangkok`) | TH | 50.2 MB | yes |
 | Beirut (`beirut`) | LB | 5.8 MB | no |
 | Bengaluru (`bengaluru`) | IN | 40.5 MB | no |
 | Bishkek (`bishkek`) | KG | 5.6 MB | no |
@@ -440,7 +441,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Damascus (`damascus`) | SY | 5.8 MB | no |
 | Dammam & Khobar (`dammam`) | SA | 9.2 MB | no |
 | Davao (`davao`) | PH | 5.2 MB | no |
-| Delhi (`delhi`) | IN | 34.1 MB | yes |
+| Delhi (`delhi`) | IN | 34.2 MB | yes |
 | Dhaka (`dhaka`) | BD | 12.9 MB | no |
 | Doha (`doha`) | QA | 15.1 MB | no |
 | Dubai (`dubai`) | AE | 22.6 MB | yes |
@@ -511,7 +512,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Sendai (`sendai`) | JP | 14.0 MB | no |
 | Seoul (`seoul`) | KR | 34.2 MB | no |
 | Siem Reap (`siem-reap`) | KH | 2.8 MB | no |
-| Singapore (`singapore`) | SG | 20.1 MB | yes |
+| Singapore (`singapore`) | SG | 20.3 MB | yes |
 | Surabaya (`surabaya`) | ID | 17.3 MB | no |
 | Suwon (`suwon`) | KR | 9.7 MB | no |
 | Taichung (`taichung`) | TW | 21.3 MB | no |
@@ -586,7 +587,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 
 | City | Country | Size | Transit |
 |------|---------|------|---------|
-| Adelaide (`adelaide`) | AU | 18.9 MB | no |
+| Adelaide (`adelaide`) | AU | 20.1 MB | yes |
 | Auckland (`auckland`) | NZ | 20.9 MB | no |
 | Brisbane (`brisbane`) | AU | 30.6 MB | no |
 | Cairns (`cairns`) | AU | 2.3 MB | no |
@@ -598,7 +599,7 @@ City data packs for the **Dayout** iPhone app. With a city's pack, Dayout comput
 | Nadi (`nadi`) | FJ | 0.8 MB | no |
 | Perth (`perth`) | AU | 29.4 MB | no |
 | Queenstown (`queenstown`) | NZ | 1.0 MB | yes |
-| Sydney (`sydney`) | AU | 28.8 MB | yes |
+| Sydney (`sydney`) | AU | 27.2 MB | yes |
 | Tahiti (`tahiti`) | PF | 2.8 MB | no |
 | Wellington (`wellington`) | NZ | 6.3 MB | no |
 
@@ -609,14 +610,19 @@ The street networks and places come from the OpenStreetMap planet file: each cit
 ## Data licenses and credits
 
 - Street and place data © OpenStreetMap contributors, available under the Open Database License (ODbL): https://www.openstreetmap.org/copyright. The `.bin` files are derived databases of OpenStreetMap and are distributed under the same license.
-- Public transit data comes from each city's open GTFS feed and keeps the license of its source; the credit is recorded in `catalog.json` (`source`) and shown in the app. Timetables are summarized as the lines, stops and frequencies of a typical weekday, Saturday and Sunday, so they are a guide, not a live schedule. Feeds marked "unofficial" or "community" are republished by third parties from the operator's open data. Where a source below says ODbL, that city's `transit.json` is a derived database under the ODbL too.
-  - Amsterdam: OVapi / NDOV Loket (CC0).
+- Public transit data comes from each city's open GTFS feed and keeps the license of its source; the credit is recorded in `catalog.json` (`source`) and shown in the app. Timetables are summarized as the lines, stops and frequencies of a typical weekday, Saturday and Sunday, so they are a guide, not a live schedule. Feeds marked "unofficial" or "community" are republished by third parties from the operator's open data. Where a source below says ODbL or CC BY-SA, that city's `transit.json` is an adapted version under that same license.
+  - Adelaide: Adelaide Metro – Department for Infrastructure and Transport, South Australia (CC BY 4.0).
+  - Amsterdam: OVapi (CC0), line shapes © OpenStreetMap contributors (ODbL).
   - Antalya: KentKart Antalya, community GTFS by Egezenn (CC0).
   - Athens: OASA, Athens Urban Transport Organization (data.gov.gr).
   - Austin: Capital Metro (CapMetro).
-  - Bangkok: OTP Thailand, Namtang (CC BY 4.0).
+  - Bangkok: สำนักงานนโยบายและแผนการขนส่งและจราจร กระทรวงคมนาคม (CC BY 4.0).
   - Barcelona: TMB, AMB, FGC, TRAM, Renfe Rodalies.
-  - Berlin: VBB Verkehrsverbund Berlin-Brandenburg (CC BY 4.0).
+  - Belgrade: Gradska uprava grada Beograda, Sekretarijat za javni prevoz, https://data.gov.rs/sr/datasets/gtfs/, downloaded 2026-12-25 (Serbian Open Data Licence, modified).
+  - Belo Horizonte: SUMOB/BHTRANS, Prefeitura de Belo Horizonte (CC BY).
+  - Bergen: Contains data under the Norwegian licence for Open Government data (NLOD) distributed by Entur.
+  - Berlin: DELFI e.V., www.delfi.de (CC BY).
+  - Bilbao: Bizkaibus, Diputación Foral de Bizkaia, data.ctb.eus (CC BY 4.0), Renfe Data, data.renfe.com (CC BY 4.0), Bilbobus, Ayuntamiento de Bilbao, data.ctb.eus (CC BY 4.0).
   - Boston: Data provided by MassDOT / MBTA.
   - Brussels: STIB-MIVB – Open Data (CC BY 4.0, modified), TEC – Open Data (CC BY 4.0, modified), NMBS/SNCB – Open Data (CC BY 4.0, modified).
   - Budapest: BKK Budapesti Közlekedési Központ.
@@ -624,19 +630,25 @@ The street networks and places come from the OpenStreetMap planet file: each cit
   - Chicago: Data provided by CTA.
   - Christchurch: Metro, Environment Canterbury (CC BY 4.0).
   - Cleveland: Data provided by GCRTA, Greater Cleveland Regional Transit Authority.
+  - Cochabamba: Trufi Association, © OpenStreetMap contributors (ODbL).
   - Cologne: DELFI e.V., www.delfi.de (CC BY).
+  - Cork: National Transport Authority, Ireland (CC BY 4.0, modified).
   - Cádiz & Jerez: Renfe Data, data.renfe.com (CC BY 4.0).
   - Delhi: Delhi Metro, Delhi buses and NCRTC via Open Transit Data Delhi.
+  - Detroit: Detroit Department of Transportation, DDOT (CC0).
   - Dresden: DELFI e.V., www.delfi.de (CC BY).
   - Dubai: RTA Dubai (Dubai Pulse open data).
-  - Dublin: Transport for Ireland / NTA (CC BY 4.0).
+  - Dublin: National Transport Authority, Ireland (CC BY 4.0, modified).
   - Düsseldorf: DELFI e.V., www.delfi.de (CC BY).
+  - Eindhoven: OVapi (CC0), line shapes © OpenStreetMap contributors (ODbL).
   - Florence: Autolinee Toscane (via BusOne).
   - Frankfurt: DELFI e.V., www.delfi.de (CC BY).
   - Gdańsk: Zarząd Transportu Miejskiego w Gdańsku (CC0), MZK Wejherowo (CC0), Polregio, GTFS by Mikołaj Kuranowski (CC0).
   - Hamburg: DELFI e.V., www.delfi.de (CC BY).
   - Hartford: CTtransit.
+  - Helsinki: © HSL 2026 (CC BY 4.0, modified).
   - Hong Kong: Transport Department, Hong Kong SAR (DATA.GOV.HK).
+  - Kraków: Źródło: ZTP w Krakowie - www.ztp.krakow.pl (CC BY 4.0, modified), Polregio, GTFS by Mikołaj Kuranowski (CC0).
   - Kuala Lumpur: Prasarana and KTMB via data.gov.my (CC BY 4.0).
   - La Paz: Mi Teleférico, Datos Bolivia (CC BY 4.0).
   - Las Vegas: RTC Southern Nevada.
@@ -649,36 +661,44 @@ The street networks and places come from the OpenStreetMap planet file: each cit
   - Mexico City: GTFS estático de la Ciudad de México (SEMOVI / Datos Abiertos CDMX).
   - Miami: Miami-Dade Transit, City of Miami Beach, Tri-Rail, Brightline.
   - Milan: ATM / Comune di Milano (CC BY 4.0), Trenord.
-  - Munich: MVG, MVV München.
+  - Munich: DELFI e.V., www.delfi.de (CC BY).
   - New York: MTA, PATH, NYC Ferry, Staten Island Ferry.
   - Nicosia: Public Works Department, Ministry of Transport, Communications and Works, Cyprus (CC BY 4.0).
+  - Norfolk & Virginia Beach: Hampton Roads Transit (HRT).
   - Nuremberg: DELFI e.V., www.delfi.de (CC BY).
   - Oakland & East Bay: AC Transit (CC BY 3.0), Bay Area Rapid Transit (BART).
   - Orlando: LYNX, SunRail.
+  - Oslo: Contains data under the Norwegian licence for Open Government data (NLOD) distributed by Entur.
   - Oviedo & Gijón: Renfe Data, data.renfe.com (CC BY 4.0).
   - Oxford: Oxford Bus (OGL v3.0), Carousel Buses (OGL v3.0).
   - Palma de Mallorca: Consorci de Transports de Mallorca, CTM/TIB (CC BY 4.0).
   - Paris: Île-de-France Mobilités (ODbL).
   - Porto Alegre: EPTC, Prefeitura de Porto Alegre (CC BY).
-  - Prague: PID, Prague Integrated Transport (CC BY 4.0).
+  - Prague: ROPID / Pražská integrovaná doprava (PID) (CC BY 4.0).
   - Quebec City: Réseau de transport de la Capitale, RTC, Données Québec (CC BY 4.0), Société de transport de Lévis (CC BY 4.0).
   - Queenstown: Otago Regional Council (CC BY 4.0).
   - Riga: Rīgas satiksme, data.gov.lv (CC0), Pasažieru vilciens (Vivi), data.gov.lv (CC0).
   - Rio de Janeiro: Secretaria Municipal de Transportes do Rio de Janeiro (dados.mobilidade.rio).
-  - Rome: Roma Servizi per la Mobilità (CC BY 3.0 IT).
+  - Rome: Roma Servizi per la Mobilità (CC BY 3.0).
+  - Rotterdam & The Hague: OVapi (CC0), line shapes © OpenStreetMap contributors (ODbL).
+  - Sacramento: Sacramento Regional Transit (SacRT).
+  - San Diego: San Diego Metropolitan Transit System (MTS).
   - San Francisco: SFMTA Muni, BART, Caltrain, Golden Gate Transit, SF Bay Ferry.
   - Santander: Renfe Data, data.renfe.com (CC BY 4.0).
   - Seattle: Transit scheduling, geographic, and real-time data provided by permission of King County.
-  - Singapore: Unofficial Singapore GTFS by Vorld, from LTA DataMall data.
+  - Singapore: Unofficial Singapore GTFS by Vorld, weekends by thecrapone/singapore-gtfs-2026; contains information from LTA DataMall accessed in December 2026 under the Singapore Open Data Licence v1.0.
   - St. Louis: Metro Transit St. Louis (Bi-State Development).
   - Stuttgart: DELFI e.V., www.delfi.de (CC BY).
   - Sydney: Transport for NSW (CC BY 4.0).
+  - Tenerife: TITSA, Transportes Interurbanos de Tenerife (CC BY).
+  - Tirana: Municipality of Tirana, Directorate of Transportation and Road Traffic (CC BY-SA 4.0, modified).
   - Tokyo: Tokyo Metropolitan Bureau of Transportation, Toei (CC BY 4.0).
-  - Toronto: TTC (Open Government Licence – Toronto), GO Transit, UP Express.
+  - Toronto: Toronto Transit Commission (TTC) (OGL v3.0), York Region Transit, Metrolinx.
+  - Utrecht: OVapi (CC0), line shapes © OpenStreetMap contributors (ODbL).
   - Venice: ACTV / AVM Venezia, Alilaguna.
   - Victoria: Data source: BC Transit.
   - Vienna: Wiener Linien (CC BY 4.0).
   - Warsaw: ZTM Warszawa, GTFS by Mikołaj Kuranowski (CC0), WKD, GTFS by Mikołaj Kuranowski (CC0).
-- Every `transit.json` is a changed version of its source: cut to the city, merged when a city has several feeds, and summarized. Lines one has to book by phone and long-distance coaches are left out, and where a feed has no usable times between stops they are estimated from the distance (Porto Alegre). It is given as is, without any warranty of accuracy. The transit agencies do not provide, sponsor or endorse these files or the Dayout app.
+- Every `transit.json` is a changed version of its source: cut to the city, merged when a city has several feeds, and summarized. Lines one has to book by phone and long-distance coaches are left out, and where a feed has no usable times between stops they are estimated from the distance (Porto Alegre). In Buenos Aires the subway's frequencies are those the city published in 2021; the trains of Singapore and the Delhi Metro use the weekday's times at the weekend, because their feeds have none for it; in Cochabamba the feed gives every line the same frequency. Every file is given as is, without any warranty of accuracy. The transit agencies do not provide, sponsor or endorse these files or the Dayout app.
 - Cities without transit have no open GTFS feed whose license allows redistribution (or none at all).
 - In cities that do not use the Latin alphabet, places and streets carry the Latin-letter name next to the local one when OpenStreetMap has both, as `Latin (Local)`, so search works in either.
